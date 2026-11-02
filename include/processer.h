@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <string.h>
 
+// Copyright 2026 @icarotelesdasilva
 
 
 extern char buffer[4096];

@@ -1,3 +1,9 @@
+# Copyright 2026 @icarotelesdasilva
+
+
+all: bytexo
+
+
 bytexo:
 	
 	mkdir -p bytexo
@@ -5,9 +11,9 @@ bytexo:
 	sudo cp bytexo/bytexo /usr/local/bin/
 
 clean:
-	rm -rf *.bin *.o bytexo/
+	rm -rf *.bin *.o bytexo/ output.txt
 
 
-.PHONY: clean all bytexo
+.PHONY: clean all bytexo all
 
 

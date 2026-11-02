@@ -22,16 +22,23 @@ return 1;
 
 }
 
-
-
 if (strcmp(argv[1], "--version") == 0) {
 
-printf(WARNING "0.0.01 (beta)\n" RESET);
+printf(WARNING "0.0.1 (beta)\n" RESET);
 
 return 0;
 
 }
 
+
+
+if (strcmp(argv[1], "--help") == 0) {
+
+printf(NOTE "use: bytexo <file>\n" RESET);
+
+return 0;
+
+}
 
 
 
@@ -45,9 +52,17 @@ return 1;
 
 }
 
-processer(file);
+printf(WARNING "Hexadecimal values ​​can be so enormous that they might cause your computer to crash.");
+printf(NOTE "\nDo you want the result to appear in another saved file? y/n 'output.txt'?" RESET);
 
+scanf(" %c", &result);
 
+  
+  if (result == 'n' || result == 'N') {
+     	
+     	printf("\n");
+
+       processer(file);
 
 fclose(file);
 
@@ -55,3 +70,40 @@ return 0;
 
 }
 
+
+else if (result == 'y' || result == 'Y') {
+
+    FILE *output = freopen("output.txt", "w", stdout);
+
+   processer(output);
+
+    if (output == NULL) {
+
+        printf("Error creating output file.\n");
+
+        fclose(file);
+
+        return 1;
+
+    }
+
+    processer(file);
+    
+    fclose(output);
+
+    return 0;
+
+}
+ 
+  
+ 
+    else {
+
+        printf("\nInvalid option. Exiting without processing.\n");
+
+        fclose(file);
+
+        return 1;
+
+}
+}

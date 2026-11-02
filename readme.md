@@ -1,8 +1,8 @@
 ## bytexo
 
- version: 0.0.01 beta
+ version: 0.0.1 beta
 
-In its beta version (0.0.01), this project aims to provide visibility into the contents of binary or hexadecimal files. It is currently in a beta phase and will undergo continuous development, potentially evolving into a full-fledged hexadecimal editor by its final stage.
+In its beta version (0.0.1), this project aims to provide visibility into the contents of binary or hexadecimal files. It is currently in a beta phase and will undergo continuous development, potentially evolving into a full-fledged hexadecimal editor by its final stage.
 
 For now in this version the tool can read a limited 4096 characters which means 4096 bytes, a limited reading for now that will be solved in the next versions.
 
@@ -23,9 +23,8 @@ or clean:
 
 2: Run the file you want to view:
 
-a) Enter the folder and run the program
+a) run the program
 
-b) ```cd bytexo```
 
 c) ```bytexo <file>```
 

@@ -6,6 +6,8 @@
 char buffer[4096];
 size_t read;
 
+// Copyright 2026 @icarotelesdasilva
+
 
 
 int processer(FILE *file) {
@@ -21,7 +23,7 @@ while((read = fread(buffer, 1, sizeof(buffer), file)) > 0) {
 		
 		printf("%02X", (unsigned char)buffer[i]);
 
-		printf("\n");
+
 }
 }
 
