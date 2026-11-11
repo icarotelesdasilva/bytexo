@@ -9,6 +9,5 @@
 // Copyright 2026 @icarotelesdasilva
 
 
-char result;
 
 #endif

@@ -7,11 +7,8 @@
 // Copyright 2026 @icarotelesdasilva
 
 
-extern char buffer[4096];
-extern size_t read;
 
-
-int processer(FILE *file);
+int processer(FILE *file, unsigned char *buffer, size_t size);
 
 
 #endif

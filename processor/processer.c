@@ -1,39 +1,16 @@
-#include "../include/processer.h"
-
-#include <stdio.h>
-#include <string.h>
-
-char buffer[4096];
-size_t read;
-
 // Copyright 2026 @icarotelesdasilva
 
+#include "../include/processer.h"
+#include <stdio.h>
 
+int processer(FILE *file, unsigned char *buffer, size_t size) {
+    size_t bytes_read = fread(buffer, 1, size, file);
 
-int processer(FILE *file) {
+    for (size_t i = 0; i < bytes_read; i++) {
+        printf("%02X", buffer[i]);
+    }
 
-while((read = fread(buffer, 1, sizeof(buffer), file)) > 0) {
-
-
-
-
-	for(size_t i = 0; i < read; i++) {
-		
-		
-		
-		printf("%02X", (unsigned char)buffer[i]);
-
-
+    printf("\n"); 
+    
+    return 0;
 }
-}
-
-
-return 0;
-
-}
-
-
-
-
-
-
