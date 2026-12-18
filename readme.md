@@ -4,15 +4,12 @@
 
 In its beta version (0.0.1), this project aims to provide visibility into the contents of binary or hexadecimal files. It is currently in a beta phase and will undergo continuous development, potentially evolving into a full-fledged hexadecimal editor by its final stage.
 
-For now in this version the tool can read a limited 4096 characters which means 4096 bytes, a limited reading for now that will be solved in the next versions.
-
 
 How to use:
 
 1: Compile:
 
 ```make bytexo```
-
 
 
 or clean:
