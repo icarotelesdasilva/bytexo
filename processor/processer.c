@@ -7,10 +7,17 @@ int processer(FILE *file, unsigned char *buffer, size_t size) {
     size_t bytes_read = fread(buffer, 1, size, file);
 
     for (size_t i = 0; i < bytes_read; i++) {
-        printf("%02X", buffer[i]);
+        if (i % 16 == 0) {
+            printf("\n%04zX: ", i);
+        }
+
+        printf("%02X ", buffer[i]);
+
+        if (i % 16 == 7) {
+            printf(" ");
+        }
     }
 
-    printf("\n"); 
-    
+    printf("\n");
     return 0;
 }
